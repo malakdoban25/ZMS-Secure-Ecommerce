@@ -1,0 +1,73 @@
+
+@keyframes OpacityAnimation { 
+    from{opacity: 0;}
+    to{opacity: 1; }
+}
+
+@font-face {
+  font-family: OCR A Extended;
+  src: url(Fonts/OCR_A_Extended/OCRAEXT.TTF);
+}
+
+@font-face {
+  font-family: chakra;
+  src: url(Fonts/Chakra_Petch/ChakraPetch-Regular.ttf);
+}
+
+html{
+    font-family: "chakra";
+}
+
+
+/* Style inputs with type="text", select elements and textareas */
+input[type=text], input[type=email], textarea {
+    width: 100%; 
+    padding: 12px;  
+    border: 1px solid #ccc;
+    border-radius: 4px; 
+    box-sizing: border-box;
+    margin-top: 6px; 
+    /* margin-bottom: 1px; */
+    resize: vertical 
+  }
+
+  /* Style the submit button with a specific background color etc */
+  input[type=submit], input[type=reset] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  /* When moving the mouse over the submit button, add a darker green color */
+  input[type=submit]:hover, input[type=reset]:hover {
+    background-color: #45a049;
+  }
+  
+  /* Add a background color and some padding around the form */
+  .container {
+    color: #CA3E47;
+    border-radius: 5px;
+    padding: 20px 20px 0 20px;
+  }
+
+footer{
+    width: 100%;
+    height: 40px;
+    position:fixed;
+    bottom: 0;
+    padding: 5px;
+    background-color: var(--head-foot-color);
+    box-shadow: 1px 1px 8px var(--shadow-color);
+    color: var(--text-color);
+    align-items: center;
+    /* align-content: center; */
+    justify-content: center;
+    text-align: center;
+    
+}
+
+  
